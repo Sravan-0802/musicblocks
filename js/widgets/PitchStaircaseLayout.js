@@ -24,7 +24,7 @@
     Globals location
     - js/utils/utils.js
         _
-    - js/base64Utils.js
+    - js/utils/musicutils-modecore.js
         base64Encode
     - js/utils/utils-logic.js
         clampNumber
